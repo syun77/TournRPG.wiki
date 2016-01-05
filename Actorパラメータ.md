@@ -1,5 +1,7 @@
 ## Params.hx
 
+https://github.com/syun77/TournRPG/blob/master/source/jp_2dgames/game/actor/Params.hx
+
 | 項目       | 物理名   | 型   | 詳細 |
 |:-----------|:---------|:-----|:-----|
 | 生存フラグ | exists   |Bool  |未使用の場合は false |
